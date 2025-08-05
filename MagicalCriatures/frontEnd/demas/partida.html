@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Creatures - Selección de Poder</title>
+    <link rel="icon" href="../img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="../css/partida.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .poder.seleccionado {
+            border: 3px solid #28a745;
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(40, 167, 69, 0.5);
+        }
+        .jugador.turno-actual {
+            border: 2px solid #007bff;
+            background-color: rgba(0, 123, 255, 0.1);
+        }
+        .poder-seleccionado {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+        .loading-spinner {
+            text-align: center;
+            padding: 20px;
+        }
+        .esperando-seleccion {
+            text-align: center;
+            padding: 30px;
+            background-color: rgba(255, 193, 7, 0.1);
+            border: 2px solid #ffc107;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .primer-jugador {
+            border: 2px solid #28a745;
+            background-color: rgba(40, 167, 69, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="fondo">
+        <div class="juego-container">
+            <h2 class="txt-ronda" id="ronda-actual">Ronda 1</h2>
+            
+            <div class="jugadores" id="jugadores-container">
+                <div class="loading-spinner">
+                    <div class="spinner-border text-light" role="status">
+                        <span class="visually-hidden">Cargando jugadores...</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="seleccion-container">
+                <h3>Selecciona un poder para competir</h3>
+                <div class="poderes">
+                    <div class="poder" data-poder="fuerza">
+                        <p>Fuerza</p>
+                        <img src="../img/fuerza.png" alt="Fuerza">
+                    </div>
+                    <div class="poder" data-poder="velocidad">
+                        <p>Velocidad</p>
+                        <img src="../img/velocidad.png" alt="Velocidad">
+                    </div>
+                    <div class="poder" data-poder="resistencia">
+                        <p>Resistencia</p>
+                        <img src="../img/resistencia.png" alt="Resistencia">
+                    </div>
+                    <div class="poder" data-poder="sigilo">
+                        <p>Sigilo</p>
+                        <img src="../img/sigilo.png" alt="Sigilo">
+                    </div>
+                    <div class="poder" data-poder="sabiduria">
+                        <p>Sabiduría</p>
+                        <img src="../img/sabiduria.png" alt="Sabiduría">
+                    </div>
+                    <div class="poder" data-poder="curacion">
+                        <p>Curación</p>
+                        <img src="../img/curacion.png" alt="Curación">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/partida.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
